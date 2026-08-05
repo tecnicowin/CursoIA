@@ -1,0 +1,39 @@
+# Manual: Cumplimiento y Normativas de IA
+
+## Modulo 114 - Semana 13-14
+
+### Contenido
+
+1. **Regulaciones Globales**
+   - EU AI Act y clasificacion por riesgo
+   - Executive Order de EE.UU. sobre IA
+   - Leyes nacionales de IA
+   - Armonizacion internacional
+
+2. **Cumplimiento Tecnico**
+   - Evaluacion de conformidad
+   - Documentacion requerida
+   - Pruebas de seguridad obligatorias
+   - Registro de sistemas de IA
+
+3. **Auditoria y Gobernanza**
+   - Procesos de auditoria de IA
+   - Roles y responsabilidades
+   - Gestion de riesgos residuales
+   - Reportes de cumplimiento
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Clasificar un sistema de IA bajo EU AI Act
+- Ejercicio 2: Crear un dossier de conformidad para un chatbot
+- Ejercicio 3: Diseñar un proceso de auditoria interna de IA
+
+### Recursos Adicionales
+
+- EU AI Act - Portal oficial
+- NIST AI RMF
+- ISO/IEC 42001 - Gestion de IA
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

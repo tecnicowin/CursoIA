@@ -1,0 +1,39 @@
+# Manual: Seguridad en Bases de Datos Vectoriales
+
+## Modulo 111 - Semana 11-12
+
+### Contenido
+
+1. **Fundamentos de Bases Vectoriales**
+   - Que son las embeddings
+   - Algoritmos de busqueda (ANN, HNSW)
+   - Principales bases de datos vectoriales
+   - Casos de uso en IA
+
+2. **Vulnerabilidades**
+   - Inyeccion de embeddings maliciosos
+   - Extraccion de datos via busqueda
+   - Ataques de inferencia
+   - Manipulacion de indices
+
+3. **Proteccion**
+   - Control de acceso a colecciones
+   - Encriptacion en reposo y tránsito
+   - Validacion de inputs
+   - Monitoreo de consultas
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Configurar Pinecone con autenticacion segura
+- Ejercicio 2: Implementar busqueda con filtros de seguridad
+- Ejercicio 3: Auditar permisos en una base de datos vectorial
+
+### Recursos Adicionales
+
+- Documentacion de Pinecone Security
+- Guia de Weaviate Access Control
+- Best practices de Chroma DB
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

@@ -1,0 +1,39 @@
+# Manual: Arquitecturas de IA Seguras
+
+## Modulo 116 - Semana 15-16
+
+### Contenido
+
+1. **Principios de Diseno Seguro**
+   - Security by Design
+   - Zero Trust para IA
+   - Least privilege en modelos
+   - Defensa en profundidad
+
+2. **Arquitecturas Recomendadas**
+   - Separacion de componentes
+   - API Gateway con autenticacion
+   - Encriptacion end-to-end
+   - Aislamiento de modelos
+
+3. **Operaciones Seguras**
+   - CI/CD seguro para ML
+   - Model versioning y rollback
+   - Secret management
+   - Logging y auditoria continua
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Disenar una arquitectura segura para un servicio de LLM
+- Ejercicio 2: Implementar autenticacion y autorizacion en APIs de IA
+- Ejercicio 3: Configurar un pipeline de ML seguro con git y contenedores
+
+### Recursos Adicionales
+
+- OWASP ML Security Top 10
+- Google ML Design Patterns
+- AWS Well-Architected for ML
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

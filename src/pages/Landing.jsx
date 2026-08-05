@@ -1,12 +1,13 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { levels, modules } from '../data/modules'
+import { levels as aiLevels, modules as aiModules } from '../data/modules'
+import { levels as csLevels, modules as csModules } from '../data/cybersecurityModules'
 
 const features = [
   { icon: '🧠', title: 'Aprende Sin Codigo', desc: 'Domina herramientas de IA sin escribir codigo.' },
   { icon: '⚡', title: 'Automatiza Todo', desc: 'Conecta apps y deja que la IA trabaje por ti.' },
-  { icon: '🤖', title: 'Crea Chatbots', desc: 'Asistentes virtuales para cualquier negocio.' },
-  { icon: '🚀', title: 'Lanza Apps', desc: 'Aplicaciones completas con interfaces visuales.' }
+  { icon: '🛡️', title: 'Ciberseguridad', desc: 'Protege sistemas con IA y seguridad avanzada.' },
+  { icon: '🚀', title: 'Certificacion', desc: 'Obtien certificados al aprobar cada nivel.' }
 ]
 
 const tiers = [
@@ -15,6 +16,11 @@ const tiers = [
   { name: 'Oro', range: '500-999 pts', color: '#FFD700', icon: '🥇' },
   { name: 'Diamante', range: '1000+ pts', color: '#B9F2FF', icon: '💎' }
 ]
+
+const courseColors = {
+  ai: { from: '#1a5276', to: '#48c9b0' },
+  cybersecurity: { from: '#065f46', to: '#10b981' }
+}
 
 export default function Landing() {
   return (
@@ -28,7 +34,7 @@ export default function Landing() {
           </div>
           <div className="inline-flex items-center gap-2 bg-[#48c9b0]/10 border border-[#48c9b0]/20 rounded-full px-4 py-1.5 mb-8">
             <span className="w-1.5 h-1.5 bg-[#48c9b0] rounded-full animate-pulse" />
-            <span className="text-[#48c9b0] text-xs font-medium tracking-wide uppercase">24 Semanas de Estudio</span>
+            <span className="text-[#48c9b0] text-xs font-medium tracking-wide uppercase">Plataforma de Aprendizaje IA</span>
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">
             Domina la{' '}
@@ -37,14 +43,14 @@ export default function Landing() {
             <span className="text-dark-300 text-3xl sm:text-4xl lg:text-5xl font-semibold">Sin Escribir Codigo</span>
           </h1>
           <p className="text-base sm:text-lg text-dark-400 max-w-xl mx-auto mb-10 leading-relaxed">
-            3 niveles de aprendizaje progresivo. Desde fundamentos hasta liderazgo corporativo de IA.
+            Dos carreras completas: IA No-code y Ciberseguridad con IA. Aprende a tu ritmo con proyectos reales.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/register" className="bg-gradient-to-r from-[#1a5276] to-[#48c9b0] hover:opacity-90 text-white px-8 py-3.5 rounded-xl text-base font-semibold transition-all hover:scale-[1.02] flex items-center justify-center gap-2 shadow-lg shadow-[#48c9b0]/20">
               Empezar Gratis <ArrowRight size={18} />
             </Link>
-            <a href="#niveles" className="border border-dark-600 hover:border-dark-400 text-dark-300 px-8 py-3.5 rounded-xl text-base font-medium transition-colors">
-              Ver Programa
+            <a href="#cursos" className="border border-dark-600 hover:border-dark-400 text-dark-300 px-8 py-3.5 rounded-xl text-base font-medium transition-colors">
+              Ver Cursos
             </a>
           </div>
         </div>
@@ -55,7 +61,7 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Que Aprenderas</h2>
-            <p className="text-dark-400 max-w-lg mx-auto">Desde fundamentos hasta liderazgo corporativo de IA.</p>
+            <p className="text-dark-400 max-w-lg mx-auto">Dos carreras completas con proyectos reales desde la primera semana.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {features.map((f, i) => (
@@ -69,40 +75,82 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* 3 Levels */}
-      <section id="niveles" className="py-24 px-6 bg-white/[0.01]">
+      {/* 2 Courses */}
+      <section id="cursos" className="py-24 px-6 bg-white/[0.01]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">3 Niveles de Aprendizaje</h2>
-            <p className="text-dark-400 max-w-lg mx-auto">Progresion completa de basico a experto corporativo.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">2 Carreras Completas</h2>
+            <p className="text-dark-400 max-w-lg mx-auto">Elige tu camino o toma ambos.</p>
           </div>
-          <div className="space-y-6">
-            {levels.map((level) => {
-              const levelModules = modules.filter(m => m.level === level.id)
-              return (
-                <div key={level.id} className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-6 sm:p-8">
-                  <div className="flex items-center gap-3 mb-4">
-                    <span className="text-2xl">{level.icon}</span>
-                    <div>
-                      <h3 className="text-lg font-bold" style={{ color: level.color }}>Nivel {level.id}: {level.name}</h3>
-                      <p className="text-dark-400 text-sm">{level.subtitle} · {level.weeks}</p>
+
+          {/* AI Course */}
+          <div className="mb-10">
+            <div className="flex items-center gap-3 mb-6">
+              <span className="text-3xl">🤖</span>
+              <div>
+                <h3 className="text-xl font-bold text-white">IA No-code: Especialista en Vibe Coding</h3>
+                <p className="text-dark-400 text-sm">3 niveles · 12 modulos · 36 lecciones · 24 semanas</p>
+              </div>
+            </div>
+            <div className="space-y-4">
+              {aiLevels.map((level) => {
+                const levelModules = aiModules.filter(m => m.level === level.id)
+                return (
+                  <div key={level.id} className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-6">
+                    <div className="flex items-center gap-3 mb-3">
+                      <span className="text-xl">{level.icon}</span>
+                      <div>
+                        <h4 className="font-bold" style={{ color: level.color }}>Nivel {level.id}: {level.name}</h4>
+                        <p className="text-dark-400 text-xs">{level.subtitle} · {level.weeks}</p>
+                      </div>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {levelModules.map((mod) => (
+                        <div key={mod.id} className="flex items-center gap-2 bg-white/[0.02] rounded-lg p-2.5">
+                          <span>{mod.icon}</span>
+                          <span className="text-sm text-dark-200">{mod.title}</span>
+                        </div>
+                      ))}
                     </div>
                   </div>
-                  <p className="text-dark-300 text-sm mb-5 leading-relaxed">{level.description}</p>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    {levelModules.map((mod) => (
-                      <div key={mod.id} className="flex items-center gap-3 bg-white/[0.02] rounded-xl p-3">
-                        <span className="text-lg">{mod.icon}</span>
-                        <div>
-                          <div className="text-sm font-medium text-white">{mod.title}</div>
-                          <div className="text-xs text-dark-500">{mod.weekRange}</div>
-                        </div>
+                )
+              })}
+            </div>
+          </div>
+
+          {/* Cybersecurity Course */}
+          <div>
+            <div className="flex items-center gap-3 mb-6">
+              <span className="text-3xl">🛡️</span>
+              <div>
+                <h3 className="text-xl font-bold text-white">Ciberseguridad con IA</h3>
+                <p className="text-dark-400 text-sm">4 niveles · 16 modulos · 48 lecciones · 32 semanas</p>
+              </div>
+            </div>
+            <div className="space-y-4">
+              {csLevels.map((level) => {
+                const levelModules = csModules.filter(m => m.level === level.id)
+                return (
+                  <div key={level.id} className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-6">
+                    <div className="flex items-center gap-3 mb-3">
+                      <span className="text-xl">{level.icon}</span>
+                      <div>
+                        <h4 className="font-bold" style={{ color: level.color }}>Nivel {level.id}: {level.name}</h4>
+                        <p className="text-dark-400 text-xs">{level.subtitle} · {level.weeks}</p>
                       </div>
-                    ))}
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {levelModules.map((mod) => (
+                        <div key={mod.id} className="flex items-center gap-2 bg-white/[0.02] rounded-lg p-2.5">
+                          <span>{mod.icon}</span>
+                          <span className="text-sm text-dark-200">{mod.title}</span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
-                </div>
-              )
-            })}
+                )
+              })}
+            </div>
           </div>
         </div>
       </section>
@@ -112,7 +160,7 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Sistema de Niveles</h2>
-            <p className="text-dark-400 max-w-lg mx-auto">Gana puntos completando lecciones y quizzes.</p>
+            <p className="text-dark-400 max-w-lg mx-auto">Gana puntos completando lecciones y quizzes en ambos cursos.</p>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-5">
             {tiers.map((t) => (
@@ -130,7 +178,7 @@ export default function Landing() {
       <section className="py-24 px-6">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">Listo para Empezar?</h2>
-          <p className="text-dark-400 mb-8">Unete y transforma tu carrera con habilidades de IA.</p>
+          <p className="text-dark-400 mb-8">Unete y transforma tu carrera con habilidades de IA y Ciberseguridad.</p>
           <Link to="/register" className="inline-flex items-center gap-2 bg-gradient-to-r from-[#1a5276] to-[#48c9b0] hover:opacity-90 text-white px-8 py-3.5 rounded-xl text-base font-semibold transition-all hover:scale-[1.02] shadow-lg shadow-[#48c9b0]/20">
             Comenzar Ahora <ArrowRight size={18} />
           </Link>

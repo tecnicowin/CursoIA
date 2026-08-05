@@ -1,0 +1,39 @@
+# Manual: Automatizacion de Respuesta a Incidentes
+
+## Modulo 107 - Semana 7-8
+
+### Contenido
+
+1. **Marco de Respuesta a Incidentes**
+   - Fases del ciclo de vida
+   - NIST SP 800-61
+   - Clasificacion de severidad
+   - Comunicacion durante incidentes
+
+2. **Automatizacion con IA**
+   - SOAR con capacidades de ML
+   - Respuesta automatica a alertas
+   - Orquestacion de herramientas
+   - Playbooks inteligentes
+
+3. **Herramientas Practicas**
+   - TheHive y Cortex
+   - Shuffle SOAR
+   - Wazuh para respuesta automatica
+   - Integracion con APIs de seguridad
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Configurar un playbook automatico para phishing
+- Ejercicio 2: Crear un dashboard de monitoreo de incidentes
+- Ejercicio 3: Automatizar containment de hosts comprometidos
+
+### Recursos Adicionales
+
+- Documentacion de TheHive
+- Guia de NIST para IR
+- Ejemplos de playbooks de SOAR
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

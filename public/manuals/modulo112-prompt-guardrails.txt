@@ -1,0 +1,39 @@
+# Manual: Prompt Guardrails
+
+## Modulo 112 - Semana 11-12
+
+### Contenido
+
+1. **Concepto de Guardrails**
+   - Definicion y necesidad
+   - Guardrails de entrada y salida
+   - Arquitectura de validacion
+   - Balance entre seguridad y usabilidad
+
+2. **Implementacion Tecnica**
+   - Filtrado de contenido
+   - Deteccion de inyeccion de prompts
+   - Validacion de formato
+   - Rate limiting y control de acceso
+
+3. **Herramientas y Frameworks**
+   - Guardrails AI library
+   - NeMo Guardrails (NVIDIA)
+   - LangChain output parsers
+   - Soluciones custom con regex
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Implementar un filtro de contenido para un chatbot
+- Ejercicio 2: Crear reglas de validacion para salidas de LLM
+- Ejercicio 3: Desarrollar un sistema de rate limiting personalizado
+
+### Recursos Adicionales
+
+- Documentacion de Guardrails AI
+- NeMo Guardrails documentation
+- Guia de LangChain guardrails
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

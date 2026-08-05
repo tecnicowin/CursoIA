@@ -1,0 +1,39 @@
+# Manual: Introduccion a la IA Generativa
+
+## Modulo 101 - Semana 1-2
+
+### Contenido
+
+1. **Conceptos Fundamentales**
+   - Definicion de IA generativa
+   - Diferencia entre IA generativa y tradicional
+   - Tipos de modelos generativos (GANs, VAEs, Transformers)
+   - Historia y evolucion de la IA generativa
+
+2. **Modelos de Lenguaje Grandes**
+   - Arquitectura Transformer
+   - Entrenamiento con datos masivos
+   - Capacidades de generacion de texto
+   - Limitaciones y sesgos conocidos
+
+3. **Aplicaciones en Ciberseguridad**
+   - Generacion de codigo malicioso
+   - Creacion de phishing automatizado
+   - Deteccion de contenido generado por IA
+   - Casos de uso defensivos
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Analizar diferencias entre salidas de modelos generativos
+- Ejercicio 2: Identificar texto generado por IA vs humano
+- Ejercicio 3: Configurar un entorno basico de prueba de modelos
+
+### Recursos Adicionales
+
+- Documentacion de Hugging Face Transformers
+- Guia de OpenAI para desarrolladores
+- Paper "Attention Is All You Need"
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

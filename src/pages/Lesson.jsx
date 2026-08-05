@@ -1,19 +1,48 @@
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
-import { getModule, getLesson, getNextLesson, getPreviousLesson } from '../data/modules'
+import { getCourseByModuleId } from '../data/courses'
+import { getModule as getAiModule, getLesson as getAiLesson, getNextLesson as getAiNext, getPreviousLesson as getAiPrev } from '../data/modules'
+import { getModule as getCsModule, getLesson as getCsLesson, getNextLesson as getCsNext, getPreviousLesson as getCsPrev } from '../data/cybersecurityModules'
 import { useAuth } from '../App'
 import { supabase } from '../lib/supabase'
 import { POINTS, calculateTier } from '../lib/points'
 import { ArrowLeft, ArrowRight, CheckCircle } from 'lucide-react'
 
+function resolveModule(moduleId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return getCsModule(id)
+  return getAiModule(id)
+}
+
+function resolveLesson(moduleId, lessonId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return getCsLesson(id, lessonId)
+  return getAiLesson(id, lessonId)
+}
+
+function resolveNext(moduleId, lessonId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return getCsNext(id, lessonId)
+  return getAiNext(id, lessonId)
+}
+
+function resolvePrev(moduleId, lessonId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return getCsPrev(id, lessonId)
+  return getAiPrev(id, lessonId)
+}
+
 export default function Lesson() {
-  const { moduleId, lessonId } = useParams()
-  const mod = getModule(moduleId)
-  const lesson = getLesson(moduleId, lessonId)
-  const next = getNextLesson(moduleId, lessonId)
-  const prev = getPreviousLesson(moduleId, lessonId)
+  const { courseId, moduleId, lessonId } = useParams()
+  const mod = resolveModule(moduleId)
+  const lesson = resolveLesson(moduleId, lessonId)
+  const next = resolveNext(moduleId, lessonId)
+  const prev = resolvePrev(moduleId, lessonId)
+  const course = getCourseByModuleId(parseInt(moduleId))
   const { profile, refreshProfile } = useAuth()
   const [completed, setCompleted] = useState(false)
+
+  const coursePrefix = courseId ? `/course/${courseId}` : ''
 
   if (!lesson || !mod) return (
     <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16 text-center">
@@ -124,12 +153,12 @@ export default function Lesson() {
 
   return (
     <div className="max-w-4xl mx-auto px-6 lg:px-10 py-10">
-      <Link to={`/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
+      <Link to={`${coursePrefix}/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver a {mod.title}
       </Link>
 
       <div className="mb-8">
-        <div className="text-xs text-dark-500 mb-2 tracking-wide">{mod.title} · Leccion {lessonId}</div>
+        <div className="text-xs text-dark-500 mb-2 tracking-wide">{course?.icon} {mod.title} · Leccion {lessonId}</div>
         <h1 className="text-xl sm:text-2xl font-bold text-white">{lesson.title}</h1>
       </div>
 
@@ -151,16 +180,16 @@ export default function Lesson() {
 
       <div className="flex items-center justify-between gap-4">
         {prev ? (
-          <Link to={`/module/${mod.id}/lesson/${prev.id}`} className="text-dark-400 hover:text-white transition-colors text-sm flex items-center gap-1.5">
+          <Link to={`${coursePrefix}/module/${mod.id}/lesson/${prev.id}`} className="text-dark-400 hover:text-white transition-colors text-sm flex items-center gap-1.5">
             <ArrowLeft size={14} /> Anterior
           </Link>
         ) : <div />}
         {next ? (
-          <Link to={`/module/${mod.id}/lesson/${next.id}`} className="bg-primary-600 hover:bg-primary-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-2">
+          <Link to={`${coursePrefix}/module/${mod.id}/lesson/${next.id}`} className="bg-primary-600 hover:bg-primary-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-2">
             Siguiente <ArrowRight size={14} />
           </Link>
         ) : (
-          <Link to={`/module/${mod.id}/quiz`} className="bg-amber-500 hover:bg-amber-400 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-2">
+          <Link to={`${coursePrefix}/module/${mod.id}/quiz`} className="bg-amber-500 hover:bg-amber-400 text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-2">
             Tomar Quiz <ArrowRight size={14} />
           </Link>
         )}

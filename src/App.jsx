@@ -53,7 +53,6 @@ export default function App() {
     try {
       let { data, error } = await supabase.from('profiles').select('*').eq('id', userId).single()
 
-      // Si no existe el perfil, crearlo automaticamente
       if (error || !data) {
         const { data: authUser } = await supabase.auth.getUser()
         const nombre = authUser?.user?.user_metadata?.full_name || 'Estudiante'
@@ -93,6 +92,10 @@ export default function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
             <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+            <Route path="/dashboard/:courseId" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+            <Route path="/course/:courseId/module/:moduleId" element={<ProtectedRoute><ModuleDetail /></ProtectedRoute>} />
+            <Route path="/course/:courseId/module/:moduleId/lesson/:lessonId" element={<ProtectedRoute><Lesson /></ProtectedRoute>} />
+            <Route path="/course/:courseId/module/:moduleId/quiz" element={<ProtectedRoute><Quiz /></ProtectedRoute>} />
             <Route path="/module/:moduleId" element={<ProtectedRoute><ModuleDetail /></ProtectedRoute>} />
             <Route path="/module/:moduleId/lesson/:lessonId" element={<ProtectedRoute><Lesson /></ProtectedRoute>} />
             <Route path="/module/:moduleId/quiz" element={<ProtectedRoute><Quiz /></ProtectedRoute>} />

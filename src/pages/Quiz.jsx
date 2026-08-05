@@ -1,17 +1,44 @@
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
-import { getModule } from '../data/modules'
-import { getQuiz, calculateScore } from '../data/questions'
+import { getCourseByModuleId } from '../data/courses'
+import { getModule as getAiModule } from '../data/modules'
+import { getModule as getCsModule } from '../data/cybersecurityModules'
+import { getQuiz as getAiQuiz, calculateScore as calcAiScore } from '../data/questions'
+import { cybersecurityQuizzes } from '../data/cybersecurityQuestions'
 import { useAuth } from '../App'
 import { supabase } from '../lib/supabase'
 import { POINTS, calculateTier } from '../lib/points'
 import { ArrowLeft, RotateCcw, Award } from 'lucide-react'
 
+function resolveModule(moduleId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return getCsModule(id)
+  return getAiModule(id)
+}
+
+function resolveQuiz(moduleId) {
+  const id = parseInt(moduleId)
+  if (id >= 101) return cybersecurityQuizzes.find(q => q.moduleId === id)
+  return getAiQuiz(moduleId)
+}
+
+function calculateScore(quiz, answers) {
+  let correct = 0
+  quiz.questions.forEach((q, idx) => {
+    if (answers[idx] === q.correct) correct++
+  })
+  const score = Math.round((correct / quiz.questions.length) * 100)
+  return { score, correct, total: quiz.questions.length, passed: score >= 70 }
+}
+
 export default function Quiz() {
-  const { moduleId } = useParams()
+  const { courseId, moduleId } = useParams()
   const { profile, refreshProfile } = useAuth()
-  const mod = getModule(moduleId)
-  const quiz = getQuiz(moduleId)
+  const mod = resolveModule(moduleId)
+  const quiz = resolveQuiz(moduleId)
+  const course = getCourseByModuleId(parseInt(moduleId))
+
+  const coursePrefix = courseId ? `/course/${courseId}` : ''
 
   const [currentQ, setCurrentQ] = useState(0)
   const [answers, setAnswers] = useState({})
@@ -52,7 +79,6 @@ export default function Quiz() {
 
   function retryQuiz() { setCurrentQ(0); setAnswers({}); setSubmitted(false); setResult(null) }
 
-  // Result screen
   if (submitted && result) return (
     <div className="max-w-lg mx-auto px-6 py-12">
       <div className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-8 text-center">
@@ -83,7 +109,7 @@ export default function Quiz() {
               <Award size={15} /> Ver Certificados
             </Link>
           )}
-          <Link to={`/module/${mod.id}`} className="text-dark-400 hover:text-white text-sm text-center transition-colors">
+          <Link to={`${coursePrefix}/module/${mod.id}`} className="text-dark-400 hover:text-white text-sm text-center transition-colors">
             Volver al Modulo
           </Link>
         </div>
@@ -91,16 +117,15 @@ export default function Quiz() {
     </div>
   )
 
-  // Quiz questions
   return (
     <div className="max-w-2xl mx-auto px-6 py-10">
-      <Link to={`/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
+      <Link to={`${coursePrefix}/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver a {mod.title}
       </Link>
 
       <div className="mb-8">
         <div className="flex justify-between text-xs text-dark-500 mb-2">
-          <span>{quiz.title}</span>
+          <span>{course?.icon} {quiz.title}</span>
           <span>{currentQ + 1} / {total}</span>
         </div>
         <div className="h-1 bg-dark-700/50 rounded-full overflow-hidden">

@@ -1,0 +1,39 @@
+# Manual: Analisis de Logs con IA
+
+## Modulo 105 - Semana 5-6
+
+### Contenido
+
+1. **Fuentes de Logs**
+   - Logs de sistema operativo
+   - Logs de aplicaciones web
+   - Logs de red y firewall
+   - Logs de bases de datos
+
+2. **Procesamiento con IA**
+   - Normalizacion de logs
+   - Deteccion de patrones anomalos
+   - Clasificacion automatica de eventos
+   - Correlacion entre fuentes multiples
+
+3. **Herramientas de Analisis**
+   - ELK Stack con IA
+   - Splunk Machine Learning Toolkit
+   - Soluciones de SIEM con ML
+   - Scripts personalizados con Python
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Configurar ingesta de logs en un sistema SIEM
+- Ejercicio 2: Crear un modelo de deteccion de anomalías con scikit-learn
+- Ejercicio 3: Generar alertas automaticas basadas en patrones criticos
+
+### Recursos Adicionales
+
+- Documentacion de Elastic SIEM
+- Guia de Splunk ML
+- Tutorial de Python para analisis de logs
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

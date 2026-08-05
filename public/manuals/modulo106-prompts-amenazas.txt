@@ -1,0 +1,39 @@
+# Manual: Prompts para Deteccion de Amenazas
+
+## Modulo 106 - Semana 5-6
+
+### Contenido
+
+1. **Ingenieria de Prompts para Seguridad**
+   - Prompts de clasificacion de amenazas
+   - Analisis de malware con LLMs
+   - Extraccion de Indicadores de Compromiso (IoCs)
+   - Resumen automatizado de incidentes
+
+2. **Tecnicas Avanzadas**
+   - Chain of Thought para analisis forense
+   - Few-shot para clasificar tipos de ataque
+   - Prompt injection defensivo
+   - Evaluacion de calidad de respuestas
+
+3. **Casos de Uso Practicos**
+   - Analisis de archivos sospechosos
+   - Revision de reglas de firewall
+   - Generacion de reportes de seguridad
+   - Monitoreo de redes sociales
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear prompts para clasificar 100 logs de seguridad
+- Ejercicio 2: Desarrollar un chain of thought para investigar un incidente
+- Ejercicio 3: Evaluar la precision de diferentes prompts de deteccion
+
+### Recursos Adicionales
+
+- Guia de prompts de Anthropic para seguridad
+- Prompt Engineering Guide
+- Benchmark de modelos para ciberseguridad
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

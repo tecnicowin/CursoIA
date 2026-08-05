@@ -1,0 +1,39 @@
+# Manual: Conceptos de Ciberseguridad
+
+## Modulo 102 - Semana 1-2
+
+### Contenido
+
+1. **Fundamentos de Seguridad**
+   - Triada CIA (Confidencialidad, Integridad, Disponibilidad)
+   - Amenazas, vulnerabilidades y riesgos
+   - Modelos de amenazas comunes
+   - Marco de trabajo NIST
+
+2. **Vectores de Ataque Comunes**
+   - Malware y ransomware
+   - Ataques de denegacion de servicio
+   - Inyeccion de SQL y XSS
+   - Ingenieria social basica
+
+3. **Rol de la IA en Seguridad**
+   - Deteccion anomala basada en ML
+   - Analisis de comportamiento
+   - Automatizacion de respuestas
+   - Limitaciones de la IA en seguridad
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Mapear vectores de ataque en una red corporativa
+- Ejercicio 2: Clasificar vulnerabilidades usando CVSS
+- Ejercicio 3: Configurar reglas basicas de deteccion de intrusiones
+
+### Recursos Adicionales
+
+- OWASP Top 10 - Lista actualizada
+- NIST Cybersecurity Framework
+- MITRE ATT&CK Framework
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

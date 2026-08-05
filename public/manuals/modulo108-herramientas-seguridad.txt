@@ -1,0 +1,39 @@
+# Manual: Herramientas de Seguridad con IA
+
+## Modulo 108 - Semana 7-8
+
+### Contenido
+
+1. **EDR y XDR con IA**
+   - Endpoint Detection and Response
+   - Extended Detection and Response
+   - Analisis de comportamiento endpoint
+   - Respuesta automatizada
+
+2. **Herramientas de Analisis**
+   - VirusTotal y APIs de analisis
+   - Cuckoo Sandbox con ML
+   - Maltego para OSINT
+   - Shodan y Censys
+
+3. **Plataformas Integradas**
+   - Microsoft Sentinel con AI
+   - CrowdStrike Falcon
+   - Carbon Black
+   - Soluciones open source
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Configurar un laboratorio con VirusTotal API
+- Ejercicio 2: Analizar malware en sandbox automatizado
+- Ejercicio 3: Comparar resultados entre tres herramientas de analisis
+
+### Recursos Adicionales
+
+- Documentacion de VirusTotal API
+- Guia de Cuckoo Sandbox
+- Evaluacion de EDR por Gartner
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

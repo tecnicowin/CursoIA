@@ -1,0 +1,39 @@
+# Manual: Data Poisoning y Ataques Adversarios
+
+## Modulo 110 - Semana 9-10
+
+### Contenido
+
+1. **Data Poisoning**
+   - Tipos de poisoning (label, clean-label, backdoor)
+   - Vectores de inyeccion de datos
+   - Impacto en modelos de ML
+   - Deteccion de datos comprometidos
+
+2. **Ataques Adversarios**
+   - Evasión y perturbaciones
+   - Ataques de caja blanca y negra
+   - Adversarial examples
+   - FGSM y PGD
+
+3. **Defensas**
+   - Entrenamiento robusto
+   - Verificacion de integridad de datos
+   - Deteccion de adversarial examples
+   - Hardening de modelos
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Generar adversarial examples contra un clasificador
+- Ejercicio 2: Implementar data poisoning en un dataset de prueba
+- Ejercicio 3: Evaluar robustez de un modelo con adversarial training
+
+### Recursos Adicionales
+
+- Paper "Adversarial Examples in Deep Learning"
+- Guia de adversarial robustness de IBM
+- Herramienta IBM ART (Adversarial Robustness Toolbox)
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

@@ -1,0 +1,39 @@
+# Manual: Ingenieria Social con IA
+
+## Modulo 103 - Semana 3-4
+
+### Contenido
+
+1. **Psicologia del Atacante**
+   - Principios de influencia de Cialdini
+   - Urgencia y escasez en phishing
+   - Pretexting y baiting
+   - Tailgating y shoulder surfing
+
+2. **IA para Phishing Avanzado**
+   - Generacion de correos persuasivos
+   - Clonacion de sitios web con IA
+   - Deepfakes de audio y video
+   - Spear phishing automatizado
+
+3. **Defensas contra Ingenieria Social**
+   - Entrenamiento de empleados
+   - Simulacros de phishing
+   - Verificacion de identidad
+   - Politicas de comunicacion segura
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Analizar 5 correos de phishing y identificar indicadores
+- Ejercicio 2: Crear una campana de concientizacion para empleados
+- Ejercicio 3: Configurar filtros anti-phishing en correo electronico
+
+### Recursos Adicionales
+
+- Guia de NIST contra phishing
+- Herramientas de simulacion de phishing
+- Case studies de ataques sociales
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

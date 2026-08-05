@@ -1,0 +1,39 @@
+# Manual: Amenazas Predictivas con IA
+
+## Modulo 113 - Semana 13-14
+
+### Contenido
+
+1. **Analisis Predictivo en Seguridad**
+   - Modelos de prediccion de amenazas
+   - Machine Learning para forecasting
+   - Time series en ciberseguridad
+   - Metricas de evaluacion
+
+2. **Aplicaciones Practicas**
+   - Prediccion de ransomware
+   - Forecasting de campañas de phishing
+   - Anticipacion de vulnerabilidades
+   - Analisis de tendencias de amenazas
+
+3. **Implementacion**
+   - Pipeline de datos para prediccion
+   - Seleccion de modelos
+   - Entrenamiento y validacion
+   - Despliegue en produccion
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Construir un modelo predictivo de incidentes
+- Ejercicio 2: Analizar tendencias de malware con series temporales
+- Ejercicio 3: Crear un dashboard de amenazas predictivas
+
+### Recursos Adicionales
+
+- Dataset de incidentes de seguridad
+- Guia de Time Series con Python
+- Papers de ML aplicado a ciberseguridad
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

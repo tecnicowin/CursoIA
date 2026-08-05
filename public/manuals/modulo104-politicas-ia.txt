@@ -1,0 +1,39 @@
+# Manual: Politicas de Uso Seguro de IA
+
+## Modulo 104 - Semana 3-4
+
+### Contenido
+
+1. **Marcos Regulatorios**
+   - GDPR y proteccion de datos
+   - Leyes de IA por pais
+   - Cumplimiento normativo
+   - Auditoria de sistemas de IA
+
+2. **Politicas Corporativas**
+   - Uso aceptable de IA generativa
+   - Proteccion de propiedad intelectual
+   - Manejo de datos confidenciales
+   - Capacitacion obligatoria
+
+3. **Gobernanza de IA**
+   - Comites de etica en IA
+   - Evaluacion de impacto
+   - Transparencia algoritmica
+   - Responsabilidad y rendicion de cuentas
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Redactar una politica de uso de IA para una empresa
+- Ejercicio 2: Evaluar cumplimiento GDPR en un sistema de IA
+- Ejercicio 3: Crear un checklist de auditoria para herramientas de IA
+
+### Recursos Adicionales
+
+- EU AI Act - Texto completo
+- NIST AI Risk Management Framework
+- Guia de politicas de OpenAI
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

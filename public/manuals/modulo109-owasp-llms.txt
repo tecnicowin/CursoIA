@@ -1,0 +1,39 @@
+# Manual: OWASP Top 10 para LLMs
+
+## Modulo 109 - Semana 9-10
+
+### Contenido
+
+1. **Categorias Principales**
+   - LLM01: Prompt Injection
+   - LLM02: Insecure Output Handling
+   - LLM03: Training Data Poisoning
+   - LLM04: Model Denial of Service
+
+2. **Vulnerabilidades Avanzadas**
+   - LLM05: Supply Chain Vulnerabilities
+   - LLM06: Sensitive Information Disclosure
+   - LLM07: Insecure Plugin Design
+   - LLM08: Excessive Agency
+
+3. **Mitigaciones**
+   - LLM09: Overreliance
+   - LLM10: Model Theft
+   - Estrategias de defensa por capas
+   - Testing y validacion de modelos
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Simular un ataque de prompt injection y medir impacto
+- Ejercicio 2: Revisar una aplicacion contra el OWASP LLM Top 10
+- Ejercicio 3: Implementar controles de seguridad para un LLM en produccion
+
+### Recursos Adicionales
+
+- OWASP Top 10 for LLM Applications - Documento oficial
+- Guia de mitigacion OWASP
+- Casos de estudio de vulnerabilidades LLM
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*

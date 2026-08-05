@@ -1,0 +1,39 @@
+# Manual: Sesgos y Ataques Adversarios
+
+## Modulo 115 - Semana 15-16
+
+### Contenido
+
+1. **Sesgos en Sistemas de IA**
+   - Tipos de sesgos (algoritmico, datos, representacion)
+   - Impacto en decisiones de seguridad
+   - Evaluacion公平性 y equidad
+   - Estrategias de mitigacion
+
+2. **Ataques Adversarios Avanzados**
+   - Ataques de evasión en producción
+   - Model extraction y stealing
+   - Ataques al pipeline de ML
+   - Threat modeling para IA
+
+3. **Defensas y Best Practices**
+   - Robustez adversarial
+   - Monitoreo continuo de modelos
+   - Testing de seguridad de ML
+   - Incident response para IA
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Auditar un modelo de clasificacion para sesgos
+- Ejercicio 2: Ejecutar un ataque de model extraction
+- Ejercicio 3: Implementar monitoreo de drift en un modelo desplegado
+
+### Recursos Adicionales
+
+- Fairlearn de Microsoft
+- AI Fairness 360 de IBM
+- Guia de adversarial ML de MIT
+
+---
+
+*Este material es parte del curso Ciberseguridad con IA*
