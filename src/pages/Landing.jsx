@@ -61,7 +61,6 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Que Aprenderas</h2>
-            <p className="text-dark-400 max-w-lg mx-auto">Dos carreras completas con proyectos reales desde la primera semana.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {features.map((f, i) => (
