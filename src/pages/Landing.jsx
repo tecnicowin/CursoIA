@@ -84,14 +84,15 @@ export default function Landing() {
           </div>
 
           {/* AI Course */}
-          <div className="mb-10">
-            <div className="flex items-center gap-3 mb-6">
-              <span className="text-3xl">🤖</span>
+          <div className="mb-16">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="text-4xl">🤖</span>
               <div>
-                <h3 className="text-xl font-bold text-white">IA No-code: Especialista en Vibe Coding</h3>
+                <h3 className="text-xl sm:text-2xl font-bold text-white">IA No-code: Especialista en Vibe Coding</h3>
                 <p className="text-dark-400 text-sm">3 niveles · 12 modulos · 36 lecciones · 24 semanas</p>
               </div>
             </div>
+            <p className="text-dark-300 text-sm mb-6 leading-relaxed max-w-2xl">Domina la Inteligencia Artificial sin escribir codigo. Desde fundamentos hasta liderazgo corporativo.</p>
             <div className="space-y-4">
               {aiLevels.map((level) => {
                 const levelModules = aiModules.filter(m => m.level === level.id)
@@ -118,15 +119,23 @@ export default function Landing() {
             </div>
           </div>
 
+          {/* Divider */}
+          <div className="flex items-center gap-4 my-12">
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+            <span className="text-dark-500 text-xs tracking-widest uppercase">Separator</span>
+            <div className="flex-1 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+          </div>
+
           {/* Cybersecurity Course */}
           <div>
-            <div className="flex items-center gap-3 mb-6">
-              <span className="text-3xl">🛡️</span>
+            <div className="flex items-center gap-3 mb-4">
+              <span className="text-4xl">🛡️</span>
               <div>
-                <h3 className="text-xl font-bold text-white">Ciberseguridad con IA</h3>
+                <h3 className="text-xl sm:text-2xl font-bold text-white">Ciberseguridad con IA</h3>
                 <p className="text-dark-400 text-sm">4 niveles · 16 modulos · 48 lecciones · 32 semanas</p>
               </div>
             </div>
+            <p className="text-dark-300 text-sm mb-6 leading-relaxed max-w-2xl">Protege sistemas y datos con Inteligencia Artificial. Desde fundamentos de seguridad hasta gobernanza corporativa.</p>
             <div className="space-y-4">
               {csLevels.map((level) => {
                 const levelModules = csModules.filter(m => m.level === level.id)
