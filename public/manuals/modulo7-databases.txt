@@ -1,0 +1,38 @@
+# Manual: No-Code Databases y Dashboards
+
+## Modulo 7 - Semana 13-14
+
+### Contenido
+
+1. **Airtable**
+   - Tablas, campos y vistas
+   - Relaciones entre tablas
+   - Automatizaciones internas
+   - Formulas y campos calculados
+
+2. **Notion**
+   - Paginas y databases
+   - Templates y relaciones
+   - Notion API
+   - Integraciones
+
+3. **Dashboards con Retool**
+   - Componentes y datasources
+   - Queries y transformaciones
+   - Personalizacion visual
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear un CRM completo en Airtable
+- Ejercicio 2: Construir una wiki corporativa en Notion
+- Ejercicio 3: Crear un dashboard de KPIs en Retool
+
+### Recursos Adicionales
+
+- Templates de Airtable
+- Documentacion de Retool
+- Guia avanzada de Notion
+
+---
+
+*Este material es parte del curso AI Learning Platform*

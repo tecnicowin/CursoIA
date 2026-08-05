@@ -1,0 +1,41 @@
+# Manual: APIs y Webhooks para No-Coders
+
+## Modulo 8 - Semana 15-16
+
+### Contenido
+
+1. **Conceptos de API**
+   - REST y HTTP methods
+   - Endpoints y parametros
+   - Autenticacion (API Keys, OAuth)
+
+2. **Consumo de APIs**
+   - Postman y testing
+   - Headers y body
+   - Paginacion y rate limits
+
+3. **Webhooks**
+   - Que son y como funcionan
+   - Configuracion en herramientas no-code
+   - Seguridad y validacion
+
+4. **Herramientas No-Code para APIs**
+   - Postman
+   - Hoppscotch
+   - Integraciones en Make/Zapier
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Consumir una API publica y procesar datos
+- Ejercicio 2: Configurar un webhook para recibir datos
+- Ejercicio 3: Crear un flujo completo API → Procesamiento → Almacenamiento
+
+### Recursos Adicionales
+
+- APIs publicas para practicar
+- Documentacion de Postman
+- Guia de webhooks
+
+---
+
+*Este material es parte del curso AI Learning Platform*

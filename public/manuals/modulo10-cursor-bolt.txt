@@ -1,0 +1,41 @@
+# Manual: Apps No-Code con Cursor y Bolt
+
+## Modulo 10 - Semana 19-20
+
+### Contenido
+
+1. **Cursor IDE**
+   - Interfaz y configuracion
+   - Asistente de codigo con IA
+   - Edicion asistida
+
+2. **Bolt.new**
+   - Generacion de apps con IA
+   - Deploy automatico
+   - Personalizacion
+
+3. **Otras Herramientas**
+   - Replit
+   - V0.dev
+   - Lovable
+
+4. **Flujo de Trabajo**
+   - Prototipado rapido
+   - Iteracion con IA
+   - Deploy y mantenimiento
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear una landing page con Bolt
+- Ejercicio 2: Desarrollar un CRUD completo con Cursor
+- Ejercicio 3: Construir y desplegar una app funcional
+
+### Recursos Adicionales
+
+- Documentacion de Cursor
+- Templates de Bolt
+- Comunidad de builders
+
+---
+
+*Este material es parte del curso AI Learning Platform*

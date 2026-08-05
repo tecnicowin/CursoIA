@@ -1,0 +1,43 @@
+# Manual: Automatizacion Visual con Make y Zapier
+
+## Modulo 5 - Semana 9-10
+
+### Contenido
+
+1. **Fundamentos de Automatizacion**
+   - Que es un workflow
+   - Triggers y acciones
+   - Conectores entre apps
+
+2. **Make (Integromat)**
+   - Interfaz y modulos
+   - Scenarios y routers
+   - Manejo de errores
+   - Modulos HTTP
+
+3. **Zapier**
+   - Zaps y triggers
+   - Filtros y formateo
+   Multi-step Zaps
+   - Paths condicionales
+
+4. **Casos de Uso**
+   - Email marketing automatizado
+   - Sincronizacion de datos
+   - Notificaciones y alertas
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear un Zap que envie emails automaticos
+- Ejercicio 2: Construir un scenario de seguimiento de leads
+- Ejercicio 3: Automatizar la sincronización entre apps
+
+### Recursos Adicionales
+
+- Documentacion de Make
+- Documentacion de Zapier
+- Plantillas de workflows
+
+---
+
+*Este material es parte del curso AI Learning Platform*

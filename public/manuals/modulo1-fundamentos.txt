@@ -1,0 +1,39 @@
+# Manual: Fundamentos y Generacion de Contenido
+
+## Modulo 1 - Semana 1-2
+
+### Contenido
+
+1. **Modelos de Lenguaje (LLMs)**
+   - Que son los LLMs
+   - Como funcionan por detras
+   - Comparativa entre herramientas principales
+   - Ejercicios practicos de interaccion
+
+2. **Ingenieria de Prompts**
+   - Estructura de un prompt efectivo
+   - Tecnicas avanzadas (Few-shot, Chain of Thought)
+   - Plantillas reutilizables
+   - Ejercicios de creacion de prompts
+
+3. **Difusion Estable e Imagenes**
+   - Conceptos de generacion de imagenes
+   - Herramientas populares
+   - Terminologia clave
+   - Plantillas de prompts para imagenes
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear 5 prompts efectivos para diferentes contextos
+- Ejercicio 2: Generar imagenes con Leonardo.ai o Midjourney
+- Ejercicio 3: Crear un kit de marca completo usando IA
+
+### Recursos Adicionales
+
+- Documentacion oficial de OpenAI
+- Guia de prompts de Anthropic
+- Galeria de prompts para imagenes
+
+---
+
+*Este material es parte del curso AI Learning Platform*

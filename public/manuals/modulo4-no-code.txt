@@ -1,0 +1,39 @@
+# Manual: Aplicaciones No-Code Completas
+
+## Modulo 4 - Semana 7-8
+
+### Contenido
+
+1. **Interfaces con Bubble/Softr**
+   - Que es No-Code
+   - Comparativa de plataformas
+   - Pasos para crear una app
+   - Integracion con IA
+
+2. **Bases de Datos No-Code**
+   - Opciones populares (Airtable, Supabase, Firebase)
+   - Estructura de datos recomendada
+   - Relaciones entre tablas
+   - Tips de diseno
+
+3. **Despliegue en la Nube**
+   - Plataformas de hosting
+   - Paso a paso en Vercel
+   - Checklist de despliegue
+   - Monitoreo
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear interfaz en Bubble o Softr
+- Ejercicio 2: Configurar base de datos en Supabase
+- Ejercicio 3: Desplegar app en Vercel
+
+### Recursos Adicionales
+
+- Documentacion de Bubble
+- Guia de Softr
+- Tutoriales de despliegue
+
+---
+
+*Este material es parte del curso AI Learning Platform*

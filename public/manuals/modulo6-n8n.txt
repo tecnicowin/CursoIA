@@ -1,0 +1,42 @@
+# Manual: N8N y Flujos Complejos
+
+## Modulo 6 - Semana 11-12
+
+### Contenido
+
+1. **N8N Fundamentos**
+   - Instalacion y configuracion
+   - Nodos y conexiones
+   - Variables y expresiones
+
+2. **Flujos de Trabajo Complejos**
+   - Sub-workflows
+   - Condiciones y loops
+   - Manejo de errores avanzado
+
+3. **Integraciones**
+   - APIs REST
+   - Webhooks
+   - Bases de datos
+   - Email y notificaciones
+
+4. **Despliegue**
+   - Docker y nube
+   - Monitoreo y logs
+   - Seguridad
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear un flujo de procesamiento de datos
+- Ejercicio 2: Integrar N8N con una API externa
+- Ejercicio 3: Construir un sistema de notificaciones automatico
+
+### Recursos Adicionales
+
+- Documentacion oficial de N8N
+- Comunidad de workflows
+- Tutoriales avanzados
+
+---
+
+*Este material es parte del curso AI Learning Platform*

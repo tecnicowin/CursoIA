@@ -1,0 +1,41 @@
+# Manual: Etica, Seguridad y Liderazgo en IA
+
+## Modulo 12 - Semana 23-24
+
+### Contenido
+
+1. **Etica en IA**
+   - Sesgo algoritmico
+   - Transparencia y explicabilidad
+   - Privacidad de datos
+
+2. **Seguridad**
+   - Amenazas y vulnerabilidades
+   - Proteccion de datos
+   - Cumplimiento normativo (GDPR, etc.)
+
+3. **Liderazgo en Transformacion Digital**
+   - Rol del lider en IA
+   - Comunicacion de cambios
+   - Medicion de exito
+
+4. **Futuro de la IA**
+   - Tendencias emergentes
+   - Oportunidades de negocio
+   - Preparacion para el futuro
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear un politica de IA para una empresa
+- Ejercicio 2: Evaluar riesgos eticos de un proyecto de IA
+- Ejercicio 3: Disenar un plan de liderazgo digital
+
+### Recursos Adicionales
+
+- Frameworks de etica IA
+   Guias de seguridad
+   Libros recomendados
+
+---
+
+*Este material es parte del curso AI Learning Platform*

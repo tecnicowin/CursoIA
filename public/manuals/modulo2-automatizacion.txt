@@ -1,0 +1,39 @@
+# Manual: Automatizacion de Tareas con IA
+
+## Modulo 2 - Semana 3-4
+
+### Contenido
+
+1. **Triggers y Actions**
+   - Conceptos fundamentales de automatizacion
+   - Tipos de triggers comunes
+   - Acciones disponibles
+   - Flujo basico de automatizacion
+
+2. **Webhooks y APIs**
+   - Diferencia entre API y Webhook
+   - Status codes importantes
+   - Payloads y endpoints
+   - Ejemplos practicos
+
+3. **Integrando con Make/Zapier**
+   - Paso a paso en Make
+   - Configuracion de triggers
+   - Uso de IA en automatizaciones
+   - Manejo de errores
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear automatizacion basica en Make
+- Ejercicio 2: Conectar Gmail con Google Sheets
+- Ejercicio 3: Sistema de analisis de sentimiento con IA
+
+### Recursos Adicionales
+
+- Documentacion de Make
+- Guia de Zapier para principiantes
+- Plantillas de automatizaciones populares
+
+---
+
+*Este material es parte del curso AI Learning Platform*

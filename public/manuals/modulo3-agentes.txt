@@ -1,0 +1,39 @@
+# Manual: Agentes y Chatbots Personalizados
+
+## Modulo 3 - Semana 5-6
+
+### Contenido
+
+1. **Bases de Conocimiento**
+   - Tipos de fuentes de informacion
+   - Como funciona RAG
+   - Mejores practicas
+   - Herramientas populares
+
+2. **Embeddings (Conceptos Basicos)**
+   - Que son los embeddings
+   - Por que son importantes
+   - Aplicacion en chatbots
+   - No necesitas entender la matematica
+
+3. **Flujos de Conversacion**
+   - Estructura de un flujo
+   - Componentes clave
+   - Ejemplo de chatbot completo
+   - Tips para buenos flujos
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear base de conocimiento para un negocio
+- Ejercicio 2: Configurar un chatbot con Botpress
+- Ejercicio 3: Disenar flujo de atencion al cliente
+
+### Recursos Adicionales
+
+- Documentacion de Botpress
+- Guia de Voiceflow
+- Plantillas de chatbots
+
+---
+
+*Este material es parte del curso AI Learning Platform*

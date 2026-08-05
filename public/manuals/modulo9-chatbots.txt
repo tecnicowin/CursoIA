@@ -1,0 +1,42 @@
+# Manual: Chatbots y Asistentes Virtuales
+
+## Modulo 9 - Semana 17-18
+
+### Contenido
+
+1. **Tipos de Chatbots**
+   - Reglas vs IA
+   - Chatbots de servicio al cliente
+   - Chatbots de ventas
+
+2. **Plataformas No-Code**
+   - Voiceflow
+   - Botpress
+   - Chatfuel
+   - ManyChat
+
+3. **Diseno de Conversaciones**
+   - Flujos conversacionales
+   - Manejo de intenciones
+   - Fallbacks y errores
+
+4. **Integracion**
+   - Web, WhatsApp, Messenger
+   - CRM y bases de datos
+   - Analytics y metricas
+
+### Ejercicios Practicos
+
+- Ejercicio 1: Crear un chatbot de atencion al cliente
+- Ejercicio 2: Integrar un chatbot con WhatsApp
+- Ejercicio 3: Medir y optimizar el rendimiento del chatbot
+
+### Recursos Adicionales
+
+- Documentacion de Voiceflow
+- Plantillas de conversacion
+- Casos de estudio
+
+---
+
+*Este material es parte del curso AI Learning Platform*
