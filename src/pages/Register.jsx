@@ -37,11 +37,11 @@ export default function Register() {
 
   if (success) return (
     <div className="min-h-screen flex items-center justify-center px-6">
-      <div className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-8 text-center max-w-sm">
+      <div className="card-professional p-8 text-center max-w-sm animate-fadeIn">
         <div className="text-4xl mb-4">✅</div>
         <h2 className="text-lg font-bold text-white mb-2">Cuenta Creada</h2>
         <p className="text-dark-400 text-sm mb-6 leading-relaxed">Revisa tu correo para confirmar tu cuenta y luego inicia sesion.</p>
-        <Link to="/login" className="bg-primary-600 hover:bg-primary-500 text-white px-6 py-2.5 rounded-xl text-sm font-semibold transition-colors inline-block">
+        <Link to="/login" className="btn-primary">
           Ir a Iniciar Sesion
         </Link>
       </div>
@@ -50,58 +50,60 @@ export default function Register() {
 
   return (
     <div className="min-h-screen flex items-center justify-center px-6 py-16">
-      <div className="w-full max-w-sm">
+      <div className="w-full max-w-sm animate-fadeIn">
         <div className="text-center mb-10">
-          <img src="/logo-icon.svg" alt="IA" className="h-12 w-12 mx-auto mb-5" />
+          <div className="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-500/20 flex items-center justify-center mx-auto mb-5 shadow-lg shadow-sky-500/10">
+            <img src="/logo-icon.svg" alt="IA" className="h-8 w-8" />
+          </div>
           <h1 className="text-xl font-bold text-white mb-1.5">Crear Cuenta</h1>
           <p className="text-dark-400 text-sm">Empieza a aprender IA gratis</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-5">
           {error && (
-            <div className="bg-red-500/10 border border-red-500/20 text-red-400 px-4 py-3 rounded-xl text-sm">{error}</div>
+            <div className="bg-red-500/10 border border-red-500/20 text-red-400 px-4 py-3 rounded-xl text-sm animate-slideUp">{error}</div>
           )}
 
           <div>
-            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wide">Nombre completo</label>
+            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wider">Nombre completo</label>
             <div className="relative">
               <User size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-dark-500" />
               <input type="text" value={fullName} onChange={e => setFullName(e.target.value)}
-                className="w-full bg-white/[0.04] border border-white/[0.08] rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder-dark-500 focus:border-primary-500/50 focus:outline-none transition-colors"
+                className="input-professional w-full pl-10"
                 placeholder="Tu nombre" required />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wide">Correo electronico</label>
+            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wider">Correo electronico</label>
             <div className="relative">
               <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-dark-500" />
               <input type="email" value={email} onChange={e => setEmail(e.target.value)}
-                className="w-full bg-white/[0.04] border border-white/[0.08] rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder-dark-500 focus:border-primary-500/50 focus:outline-none transition-colors"
+                className="input-professional w-full pl-10"
                 placeholder="tu@email.com" required />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wide">Contrasena</label>
+            <label className="block text-xs font-medium text-dark-400 mb-2 uppercase tracking-wider">Contrasena</label>
             <div className="relative">
               <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-dark-500" />
               <input type={showPass ? 'text' : 'password'} value={password} onChange={e => setPassword(e.target.value)}
-                className="w-full bg-white/[0.04] border border-white/[0.08] rounded-xl pl-10 pr-11 py-2.5 text-sm text-white placeholder-dark-500 focus:border-primary-500/50 focus:outline-none transition-colors"
+                className="input-professional w-full pl-10 pr-11"
                 placeholder="Minimo 6 caracteres" required minLength={6} />
-              <button type="button" onClick={() => setShowPass(!showPass)} className="absolute right-3 top-1/2 -translate-y-1/2 text-dark-500 hover:text-dark-300">
+              <button type="button" onClick={() => setShowPass(!showPass)} className="absolute right-3 top-1/2 -translate-y-1/2 text-dark-500 hover:text-dark-300 transition-colors">
                 {showPass ? <EyeOff size={16} /> : <Eye size={16} />}
               </button>
             </div>
           </div>
 
-          <button type="submit" disabled={loading} className="w-full bg-primary-600 hover:bg-primary-500 disabled:opacity-50 text-white py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <button type="submit" disabled={loading} className="btn-primary w-full">
             {loading ? 'Creando...' : 'Crear Cuenta'}
           </button>
         </form>
 
         <p className="text-center text-dark-500 text-sm mt-8">
-          Ya tienes cuenta? <Link to="/login" className="text-primary-400 hover:text-primary-300 font-medium">Inicia sesion</Link>
+          Ya tienes cuenta? <Link to="/login" className="text-sky-400 hover:text-sky-300 font-medium transition-colors">Inicia sesion</Link>
         </p>
       </div>
     </div>

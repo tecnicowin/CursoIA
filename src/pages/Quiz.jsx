@@ -50,7 +50,7 @@ export default function Quiz() {
     <div className="max-w-2xl mx-auto px-6 py-16 text-center">
       <div className="text-4xl mb-4">❌</div>
       <h1 className="text-xl font-bold text-white mb-3">Quiz no encontrado</h1>
-      <Link to="/dashboard" className="text-primary-400 hover:text-primary-300 text-sm">Volver al Dashboard</Link>
+      <Link to="/dashboard" className="text-sky-400 hover:text-sky-300 text-sm">Volver al Dashboard</Link>
     </div>
   )
 
@@ -81,7 +81,7 @@ export default function Quiz() {
 
   if (submitted && result) return (
     <div className="max-w-lg mx-auto px-6 py-12">
-      <div className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-8 text-center">
+      <div className="card-professional p-8 text-center animate-fadeIn">
         <div className="text-5xl mb-5">{result.passed ? '🎉' : '😔'}</div>
         <h1 className="text-xl font-bold text-white mb-2">
           {result.passed ? 'Excelente trabajo!' : 'Sigue intentando'}
@@ -93,14 +93,14 @@ export default function Quiz() {
         <div className="inline-block bg-white/[0.04] rounded-xl px-8 py-6 mb-6">
           <div className="text-4xl font-bold mb-1" style={{ color: result.passed ? '#10b981' : '#ef4444' }}>{result.score}%</div>
           <div className="text-dark-500 text-sm">{result.correct} de {result.total} correctas</div>
-          {result.passed && <div className="text-primary-400 text-sm mt-1">+{result.score === 100 ? POINTS.QUIZ_PERFECT : POINTS.QUIZ_PASS} pts</div>}
+          {result.passed && <div className="text-sky-400 text-sm mt-1 font-medium">+{result.score === 100 ? POINTS.QUIZ_PERFECT : POINTS.QUIZ_PASS} pts</div>}
         </div>
 
-        {saving && <div className="text-primary-400 text-xs mb-4">Guardando...</div>}
+        {saving && <div className="text-sky-400 text-xs mb-4">Guardando...</div>}
 
         <div className="flex flex-col gap-3">
           {!result.passed && (
-            <button onClick={retryQuiz} className="bg-primary-600 hover:bg-primary-500 text-white py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center justify-center gap-2">
+            <button onClick={retryQuiz} className="btn-primary">
               <RotateCcw size={15} /> Intentar de Nuevo
             </button>
           )}
@@ -119,22 +119,22 @@ export default function Quiz() {
 
   return (
     <div className="max-w-2xl mx-auto px-6 py-10">
-      <Link to={`${coursePrefix}/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
+      <Link to={`${coursePrefix}/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-sky-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver a {mod.title}
       </Link>
 
-      <div className="mb-8">
-        <div className="flex justify-between text-xs text-dark-500 mb-2">
+      <div className="mb-8 animate-fadeIn">
+        <div className="flex justify-between text-xs text-dark-500 mb-2 font-medium">
           <span>{course?.icon} {quiz.title}</span>
           <span>{currentQ + 1} / {total}</span>
         </div>
-        <div className="h-1 bg-dark-700/50 rounded-full overflow-hidden">
-          <div className="h-full bg-primary-500 rounded-full transition-all duration-300" style={{ width: `${progress}%` }} />
+        <div className="h-1.5 bg-dark-700/50 rounded-full overflow-hidden">
+          <div className="h-full bg-sky-500 rounded-full transition-all duration-300" style={{ width: `${progress}%` }} />
         </div>
       </div>
 
-      <div className="bg-white/[0.03] border border-white/[0.06] rounded-2xl p-6 sm:p-8 mb-6">
-        <div className="text-xs text-primary-400 font-medium mb-3 tracking-wide">Pregunta {currentQ + 1}</div>
+      <div className="card-professional p-6 sm:p-8 mb-6 animate-slideUp" style={{ animationDelay: '0.1s' }}>
+        <div className="text-xs text-sky-400 font-semibold mb-3 tracking-wide">Pregunta {currentQ + 1}</div>
         <h2 className="text-base font-semibold text-white mb-6 leading-relaxed">{question.question}</h2>
 
         <div className="space-y-3">
@@ -142,13 +142,13 @@ export default function Quiz() {
             <button key={idx} onClick={() => selectAnswer(idx)}
               className={`w-full text-left p-4 rounded-xl border text-sm transition-all ${
                 answers[currentQ] === idx
-                  ? 'border-primary-500/50 bg-primary-500/10 text-white'
+                  ? 'border-sky-500/50 bg-sky-500/10 text-white'
                   : 'border-white/[0.06] bg-white/[0.02] text-dark-300 hover:border-white/[0.12] hover:bg-white/[0.04]'
               }`}
             >
               <div className="flex items-center gap-3">
                 <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 transition-colors ${
-                  answers[currentQ] === idx ? 'border-primary-500 bg-primary-500' : 'border-dark-500'
+                  answers[currentQ] === idx ? 'border-sky-500 bg-sky-500' : 'border-dark-500'
                 }`}>
                   {answers[currentQ] === idx && <div className="w-1.5 h-1.5 bg-white rounded-full" />}
                 </div>
@@ -169,18 +169,18 @@ export default function Quiz() {
           {quiz.questions.map((_, idx) => (
             <button key={idx} onClick={() => setCurrentQ(idx)}
               className={`w-2 h-2 rounded-full transition-colors ${
-                idx === currentQ ? 'bg-primary-500' : answers[idx] !== undefined ? 'bg-primary-800' : 'bg-dark-600'
+                idx === currentQ ? 'bg-sky-500' : answers[idx] !== undefined ? 'bg-sky-800' : 'bg-dark-600'
               }`} />
           ))}
         </div>
 
         {currentQ === total - 1 ? (
           <button onClick={submitQuiz} disabled={Object.keys(answers).length < total}
-            className="bg-emerald-600 hover:bg-emerald-500 disabled:opacity-40 disabled:cursor-not-allowed text-white px-5 py-2 rounded-xl text-sm font-semibold transition-colors">
+            className="bg-emerald-600 hover:bg-emerald-500 disabled:opacity-40 disabled:cursor-not-allowed text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
             Enviar
           </button>
         ) : (
-          <button onClick={() => setCurrentQ(currentQ + 1)} className="text-primary-400 hover:text-primary-300 text-sm transition-colors">
+          <button onClick={() => setCurrentQ(currentQ + 1)} className="text-sky-400 hover:text-sky-300 text-sm transition-colors">
             Siguiente
           </button>
         )}
