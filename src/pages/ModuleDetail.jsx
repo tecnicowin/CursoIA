@@ -16,7 +16,7 @@ export default function ModuleDetail() {
   const { profile } = useAuth()
 
   if (!mod) return (
-    <div className="max-w-3xl mx-auto px-6 py-16 text-center">
+      <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16 text-center">
       <div className="text-4xl mb-4">❌</div>
       <h1 className="text-xl font-bold text-white mb-3">Modulo no encontrado</h1>
       <Link to="/dashboard" className="text-primary-400 hover:text-primary-300 text-sm">Volver al Dashboard</Link>
@@ -27,7 +27,7 @@ export default function ModuleDetail() {
   const levelInfo = levels.find(l => l.id === mod.level)
 
   if (!levelUnlocked) return (
-    <div className="max-w-3xl mx-auto px-6 py-16 text-center">
+      <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16 text-center">
       <div className="w-16 h-16 bg-dark-700/50 rounded-2xl flex items-center justify-center mx-auto mb-6">
         <Lock size={28} className="text-dark-500" />
       </div>
@@ -40,7 +40,7 @@ export default function ModuleDetail() {
   )
 
   return (
-    <div className="max-w-3xl mx-auto px-6 py-10">
+    <div className="max-w-4xl mx-auto px-6 lg:px-10 py-10">
       <Link to="/dashboard" className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver al Dashboard
       </Link>

@@ -15,7 +15,7 @@ export default function Navbar() {
 
   return (
     <nav className="bg-[#080c18]/80 backdrop-blur-xl border-b border-white/[0.05] sticky top-0 z-50">
-      <div className="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 h-14 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5">
           <img src="/logo-icon.svg" alt="IA" className="h-7 w-7" />
           <span className="font-semibold text-sm text-dark-100 hidden sm:block">IA No-code</span>

@@ -86,7 +86,7 @@ export default function App() {
   return (
     <AuthContext.Provider value={value}>
       <Router>
-        <div className="min-h-screen bg-dark-950 text-dark-100">
+        <div className="min-h-screen bg-dark-950 text-dark-100 font-[Verdana]">
           <Navbar />
           <Routes>
             <Route path="/" element={<Landing />} />

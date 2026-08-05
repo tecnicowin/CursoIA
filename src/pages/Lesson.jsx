@@ -16,7 +16,7 @@ export default function Lesson() {
   const [completed, setCompleted] = useState(false)
 
   if (!lesson || !mod) return (
-    <div className="max-w-3xl mx-auto px-6 py-16 text-center">
+    <div className="max-w-4xl mx-auto px-6 lg:px-10 py-16 text-center">
       <div className="text-4xl mb-4">❌</div>
       <h1 className="text-xl font-bold text-white mb-3">Leccion no encontrada</h1>
       <Link to="/dashboard" className="text-primary-400 hover:text-primary-300 text-sm">Volver al Dashboard</Link>
@@ -123,7 +123,7 @@ export default function Lesson() {
   }
 
   return (
-    <div className="max-w-3xl mx-auto px-6 py-10">
+    <div className="max-w-4xl mx-auto px-6 lg:px-10 py-10">
       <Link to={`/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver a {mod.title}
       </Link>

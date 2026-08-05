@@ -91,7 +91,7 @@ export default function Quiz() {
 
   // Quiz questions
   return (
-    <div className="max-w-lg mx-auto px-6 py-10">
+    <div className="max-w-2xl mx-auto px-6 py-10">
       <Link to={`/module/${mod.id}`} className="inline-flex items-center gap-1.5 text-dark-500 hover:text-primary-400 transition-colors mb-8 text-sm">
         <ArrowLeft size={14} /> Volver a {mod.title}
       </Link>

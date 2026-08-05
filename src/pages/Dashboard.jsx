@@ -14,7 +14,7 @@ export default function Dashboard() {
   const nextTierInfo = nextTier ? TIER_CONFIG[nextTier] : null
 
   return (
-    <div className="max-w-5xl mx-auto px-6 py-12 sm:py-16">
+    <div className="max-w-6xl mx-auto px-6 lg:px-10 py-12 sm:py-16">
       <div className="mb-12">
         <h1 className="text-2xl sm:text-3xl font-bold text-white mb-2">
           Hola, {profile.full_name?.split(' ')[0] || 'Estudiante'}

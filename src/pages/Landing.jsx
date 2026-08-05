@@ -22,7 +22,7 @@ export default function Landing() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-[#48c9b0]/5 via-transparent to-transparent" />
-        <div className="relative max-w-5xl mx-auto px-6 pt-20 pb-28 text-center">
+        <div className="relative max-w-6xl mx-auto px-6 pt-20 pb-28 text-center">
           <div className="mb-8">
             <img src="/logo-full.svg" alt="IA No-code" className="h-16 sm:h-20 mx-auto" />
           </div>
@@ -52,7 +52,7 @@ export default function Landing() {
 
       {/* Features */}
       <section className="py-24 px-6">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Que Aprenderas</h2>
             <p className="text-dark-400 max-w-lg mx-auto">Desde fundamentos hasta liderazgo corporativo de IA.</p>
@@ -71,7 +71,7 @@ export default function Landing() {
 
       {/* 3 Levels */}
       <section id="niveles" className="py-24 px-6 bg-white/[0.01]">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">3 Niveles de Aprendizaje</h2>
             <p className="text-dark-400 max-w-lg mx-auto">Progresion completa de basico a experto corporativo.</p>
@@ -109,7 +109,7 @@ export default function Landing() {
 
       {/* Gamification */}
       <section className="py-24 px-6">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Sistema de Niveles</h2>
             <p className="text-dark-400 max-w-lg mx-auto">Gana puntos completando lecciones y quizzes.</p>

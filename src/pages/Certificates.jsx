@@ -20,7 +20,7 @@ export default function Certificates() {
   }
 
   return (
-    <div className="max-w-3xl mx-auto px-6 py-12">
+    <div className="max-w-4xl mx-auto px-6 lg:px-10 py-12">
       <div className="mb-10">
         <h1 className="text-xl sm:text-2xl font-bold text-white mb-2">Mis Certificados</h1>
         <p className="text-dark-400 text-sm">Certificados ganados al completar modulos y aprobar quizzes.</p>
