@@ -42,8 +42,9 @@ export default function Landing() {
             <br />
             <span className="text-dark-300 text-3xl sm:text-4xl lg:text-5xl font-semibold">Sin Escribir Codigo</span>
           </h1>
-          <p className="text-base sm:text-lg text-dark-400 max-w-xl mx-auto mb-10 leading-relaxed">
-            Dos carreras completas: IA No-code y Ciberseguridad con IA. Aprende a tu ritmo con proyectos reales.
+          <p className="text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed text-center">
+            <span className="bg-gradient-to-r from-[#48c9b0] via-[#a3e4d7] to-[#48c9b0] bg-clip-text text-transparent font-medium">Dos carreras completas: IA No-code y Ciberseguridad con IA.</span>{' '}
+            <span className="text-dark-300">Aprende a tu ritmo con proyectos reales.</span>
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/register" className="bg-gradient-to-r from-[#1a5276] to-[#48c9b0] hover:opacity-90 text-white px-8 py-3.5 rounded-xl text-base font-semibold transition-all hover:scale-[1.02] flex items-center justify-center gap-2 shadow-lg shadow-[#48c9b0]/20">
