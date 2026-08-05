@@ -85,13 +85,13 @@ export default function Landing() {
 
           {/* AI Course */}
           <div className="mb-16">
-            <div className="relative rounded-2xl overflow-hidden mb-6 h-48 sm:h-56">
-              <img src="/hero-nocode.jpg" alt="Programacion sin codigo" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark-950/80 via-transparent to-transparent" />
+            <div className="relative rounded-2xl overflow-hidden mb-6 h-64 sm:h-80 lg:h-96">
+              <img src="/hero-nocode.jpg" alt="Programacion sin codigo" className="w-full h-full object-cover object-top" />
+              <div className="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent" />
               <img src="/logo-badge.svg" alt="IA No-code" className="absolute top-4 right-4 w-10 h-10 rounded-lg shadow-lg" />
-              <div className="absolute bottom-4 left-5">
+              <div className="absolute bottom-5 left-6">
                 <h3 className="text-xl sm:text-2xl font-bold text-white drop-shadow-lg">IA No-code: Especialista en Vibe Coding</h3>
-                <p className="text-dark-200 text-sm drop-shadow">3 niveles · 12 modulos · 36 lecciones · 24 semanas</p>
+                <p className="text-dark-200 text-sm drop-shadow mt-1">3 niveles · 12 modulos · 36 lecciones · 24 semanas</p>
               </div>
             </div>
             <p className="text-dark-300 text-sm mb-6 leading-relaxed max-w-2xl">Domina la Inteligencia Artificial sin escribir codigo. Desde fundamentos hasta liderazgo corporativo.</p>
@@ -130,13 +130,13 @@ export default function Landing() {
 
           {/* Cybersecurity Course */}
           <div>
-            <div className="relative rounded-2xl overflow-hidden mb-6 h-48 sm:h-56">
-              <img src="/hero-cyberseguridad.jpg" alt="Ciberseguridad con IA" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark-950/80 via-transparent to-transparent" />
+            <div className="relative rounded-2xl overflow-hidden mb-6 h-64 sm:h-80 lg:h-96">
+              <img src="/hero-cyberseguridad.jpg" alt="Ciberseguridad con IA" className="w-full h-full object-cover object-top" />
+              <div className="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-dark-950/20 to-transparent" />
               <img src="/logo-badge.svg" alt="IA No-code" className="absolute top-4 right-4 w-10 h-10 rounded-lg shadow-lg" />
-              <div className="absolute bottom-4 left-5">
+              <div className="absolute bottom-5 left-6">
                 <h3 className="text-xl sm:text-2xl font-bold text-white drop-shadow-lg">Ciberseguridad con IA</h3>
-                <p className="text-dark-200 text-sm drop-shadow">4 niveles · 16 modulos · 48 lecciones · 32 semanas</p>
+                <p className="text-dark-200 text-sm drop-shadow mt-1">4 niveles · 16 modulos · 48 lecciones · 32 semanas</p>
               </div>
             </div>
             <p className="text-dark-300 text-sm mb-6 leading-relaxed max-w-2xl">Protege sistemas y datos con Inteligencia Artificial. Desde fundamentos de seguridad hasta gobernanza corporativa.</p>
