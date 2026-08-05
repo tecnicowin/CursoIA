@@ -55,8 +55,8 @@ export default function App() {
 
       // Si no existe el perfil, crearlo automaticamente
       if (error || !data) {
-        const { user: authUser } = await supabase.auth.getUser()
-        const nombre = authUser?.user_metadata?.full_name || 'Estudiante'
+        const { data: authUser } = await supabase.auth.getUser()
+        const nombre = authUser?.user?.user_metadata?.full_name || 'Estudiante'
         const { data: newProfile } = await supabase.from('profiles').insert({
           id: userId,
           full_name: nombre,

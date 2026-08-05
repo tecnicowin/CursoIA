@@ -21,7 +21,11 @@ export default function Register() {
     setError('')
     setLoading(true)
 
-    const { data, error: authError } = await supabase.auth.signUp({ email, password })
+    const { data, error: authError } = await supabase.auth.signUp({
+      email,
+      password,
+      options: { data: { full_name: fullName } }
+    })
     if (authError) { setError(authError.message); setLoading(false); return }
 
     if (data.user) {

@@ -41,8 +41,10 @@ export default function Quiz() {
       setSaving(true)
       const earned = res.score === 100 ? POINTS.QUIZ_PERFECT : POINTS.QUIZ_PASS
       const newPoints = (profile.total_points || 0) + earned
+      const passedModules = [...(profile.modules_passed || [])]
+      if (!passedModules.includes(parseInt(moduleId))) passedModules.push(parseInt(moduleId))
       await supabase.from('quiz_attempts').insert({ user_id: profile.id, module_id: parseInt(moduleId), score: res.score, passed: res.passed, answers })
-      await supabase.from('profiles').update({ total_points: newPoints, tier: calculateTier(newPoints) }).eq('id', profile.id)
+      await supabase.from('profiles').update({ total_points: newPoints, tier: calculateTier(newPoints), modules_passed: passedModules }).eq('id', profile.id)
       await refreshProfile()
       setSaving(false)
     }

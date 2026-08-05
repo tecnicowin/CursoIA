@@ -16,7 +16,7 @@ export default function Certificates() {
   const totalCerts = earnedModules.filter(m => m.hasPassed).length
 
   function handleDownload(mod) {
-    downloadCertificate(profile.full_name || 'Estudiante', mod.title, profile.tier, profile.total_points)
+    downloadCertificate(profile.full_name || 'Estudiante', mod.title, profile.tier, profile.total_points, mod.level)
   }
 
   return (

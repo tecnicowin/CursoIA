@@ -1,94 +1,150 @@
 import { jsPDF } from 'jspdf'
 
-export function generateCertificate(userName, moduleName, tier, points, date) {
+const LEVEL_LABELS = {
+  1: 'Basico',
+  2: 'Pro',
+  3: 'Senior'
+}
+
+const TIER_COLORS = {
+  bronce: [205, 127, 50],
+  plata: [192, 192, 192],
+  oro: [255, 215, 0],
+  diamante: [185, 242, 255]
+}
+
+export function generateCertificate(userName, moduleName, tier, points, date, levelId) {
   const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' })
+  const w = doc.internal.pageSize.getWidth()
+  const h = doc.internal.pageSize.getHeight()
+  const cx = w / 2
+  const levelLabel = LEVEL_LABELS[levelId] || 'Basico'
+  const tierColor = TIER_COLORS[tier] || TIER_COLORS.bronce
 
-  const width = doc.internal.pageSize.getWidth()
-  const height = doc.internal.pageSize.getHeight()
+  // Fondo oscuro
+  doc.setFillColor(8, 12, 24)
+  doc.rect(0, 0, w, h, 'F')
 
-  // Background
-  doc.setFillColor(15, 23, 42)
-  doc.rect(0, 0, width, height, 'F')
+  // Borde externo dorado
+  doc.setDrawColor(72, 201, 176)
+  doc.setLineWidth(2.5)
+  doc.rect(8, 8, w - 16, h - 16)
 
-  // Border
-  doc.setDrawColor(99, 102, 241)
-  doc.setLineWidth(2)
-  doc.rect(10, 10, width - 20, height - 20)
+  // Borde interno
+  doc.setDrawColor(72, 201, 176)
+  doc.setLineWidth(0.4)
+  doc.rect(13, 13, w - 26, h - 26)
 
-  // Inner border
-  doc.setDrawColor(99, 102, 241)
-  doc.setLineWidth(0.5)
-  doc.rect(15, 15, width - 30, height - 30)
+  // Linea decorativa superior
+  doc.setDrawColor(26, 82, 118)
+  doc.setLineWidth(0.8)
+  doc.line(40, 22, w - 40, 22)
 
-  // Title
-  doc.setTextColor(99, 102, 241)
-  doc.setFontSize(36)
-  doc.text('CERTIFICADO', width / 2, 50, { align: 'center' })
-
-  // Subtitle
-  doc.setTextColor(203, 213, 225)
-  doc.setFontSize(14)
-  doc.text('de Aprobacion - AI Learning Platform', width / 2, 62, { align: 'center' })
-
-  // Divider
-  doc.setDrawColor(99, 102, 241)
-  doc.setLineWidth(1)
-  doc.line(60, 70, width - 60, 70)
-
-  // Recipient text
-  doc.setTextColor(148, 163, 184)
-  doc.setFontSize(12)
-  doc.text('Otorgado a:', width / 2, 85, { align: 'center' })
-
-  // Name
-  doc.setTextColor(241, 245, 249)
-  doc.setFontSize(28)
-  doc.text(userName, width / 2, 100, { align: 'center' })
-
-  // Module text
-  doc.setTextColor(148, 163, 184)
-  doc.setFontSize(12)
-  doc.text('Por completar satisfactoriamente:', width / 2, 115, { align: 'center' })
-
-  // Module name
-  doc.setTextColor(129, 140, 248)
-  doc.setFontSize(18)
-  doc.text(moduleName, width / 2, 128, { align: 'center' })
-
-  // Tier and points
-  const tierEmoji = tier === 'diamante' ? 'DIAMANTE' : tier === 'oro' ? 'ORO' : tier === 'plata' ? 'PLATA' : 'BRONCE'
-  doc.setTextColor(203, 213, 225)
+  // Encabezado empresa
+  doc.setTextColor(72, 201, 176)
   doc.setFontSize(11)
-  doc.text(`Nivel alcanzado: ${tierEmoji} | Puntos: ${points}`, width / 2, 142, { align: 'center' })
+  doc.setFont('helvetica', 'bold')
+  doc.text('ELECTRONICA TECNICOWIN 2018 C.A.', cx, 30, { align: 'center' })
 
-  // Date
-  doc.setTextColor(100, 116, 139)
+  doc.setTextColor(150, 160, 175)
+  doc.setFontSize(8)
+  doc.setFont('helvetica', 'normal')
+  doc.text('J-411824518', cx, 36, { align: 'center' })
+
+  // Linea separadora
+  doc.setDrawColor(72, 201, 176)
+  doc.setLineWidth(0.3)
+  doc.line(70, 41, w - 70, 41)
+
+  // Titulo CERTIFICADO
+  doc.setTextColor(255, 255, 255)
+  doc.setFontSize(38)
+  doc.setFont('helvetica', 'bold')
+  doc.text('CERTIFICADO', cx, 56, { align: 'center' })
+
+  // Subtitulo
+  doc.setTextColor(150, 160, 175)
+  doc.setFontSize(12)
+  doc.setFont('helvetica', 'normal')
+  doc.text('de Aprobacion y Reconocimiento', cx, 66, { align: 'center' })
+
+  // Linea divisora
+  doc.setDrawColor(26, 82, 118)
+  doc.setLineWidth(0.6)
+  doc.line(80, 73, w - 80, 73)
+
+  // Otorgado a
+  doc.setTextColor(150, 160, 175)
+  doc.setFontSize(11)
+  doc.text('Otorgado a:', cx, 84, { align: 'center' })
+
+  // Nombre del estudiante
+  doc.setTextColor(255, 255, 255)
+  doc.setFontSize(26)
+  doc.setFont('helvetica', 'bold')
+  doc.text(userName, cx, 97, { align: 'center' })
+
+  // Linea bajo nombre
+  const nameWidth = doc.getTextWidth(userName)
+  doc.setDrawColor(72, 201, 176)
+  doc.setLineWidth(0.4)
+  doc.line(cx - nameWidth / 2 - 10, 101, cx + nameWidth / 2 + 10, 101)
+
+  // Por completar
+  doc.setTextColor(150, 160, 175)
   doc.setFontSize(10)
-  doc.text(`Fecha: ${date}`, width / 2, 155, { align: 'center' })
+  doc.setFont('helvetica', 'normal')
+  doc.text('Por completar satisfactoriamente el curso de:', cx, 110, { align: 'center' })
 
-  // ID
-  const certId = `AI-${Date.now().toString(36).toUpperCase()}`
-  doc.setFontSize(8)
-  doc.text(`ID: ${certId}`, width / 2, 165, { align: 'center' })
+  // Titulo del curso
+  doc.setTextColor(72, 201, 176)
+  doc.setFontSize(18)
+  doc.setFont('helvetica', 'bold')
+  doc.text('ESPECIALISTA EN VIBE CODING', cx, 121, { align: 'center' })
 
-  // Footer line
-  doc.setDrawColor(99, 102, 241)
-  doc.setLineWidth(0.5)
-  doc.line(60, 172, width - 60, 172)
+  // Nivel
+  doc.setTextColor(255, 255, 255)
+  doc.setFontSize(13)
+  doc.setFont('helvetica', 'bold')
+  doc.text(`Nivel: ${levelLabel}`, cx, 131, { align: 'center' })
 
-  doc.setTextColor(100, 116, 139)
-  doc.setFontSize(8)
-  doc.text('AI Learning Platform - Certificado de Aprobacion', width / 2, 180, { align: 'center' })
+  // Puntos y tier
+  const tierName = tier.charAt(0).toUpperCase() + tier.slice(1)
+  doc.setTextColor(...tierColor)
+  doc.setFontSize(10)
+  doc.setFont('helvetica', 'normal')
+  doc.text(`Puntos acumulados: ${points} pts  |  Rango: ${tierName}`, cx, 140, { align: 'center' })
+
+  // Fecha
+  doc.setTextColor(130, 140, 155)
+  doc.setFontSize(9)
+  doc.text(`Fecha de emision: ${date}`, cx, 152, { align: 'center' })
+
+  // ID del certificado
+  const certId = `TCW-${Date.now().toString(36).toUpperCase()}`
+  doc.setFontSize(7)
+  doc.text(`ID: ${certId}`, cx, 158, { align: 'center' })
+
+  // Linea inferior
+  doc.setDrawColor(26, 82, 118)
+  doc.setLineWidth(0.6)
+  doc.line(70, 164, w - 70, 164)
+
+  // Footer
+  doc.setTextColor(100, 110, 125)
+  doc.setFontSize(7)
+  doc.text('Electronica Tecnicowin 2018 C.A.  |  Plataforma de IA No-code', cx, 170, { align: 'center' })
+  doc.text('Desarrollado por Tecnicowin 2018 C.A.  |  J-411824518', cx, 175, { align: 'center' })
 
   return doc
 }
 
-export function downloadCertificate(userName, moduleName, tier, points) {
+export function downloadCertificate(userName, moduleName, tier, points, levelId) {
   const date = new Date().toLocaleDateString('es-ES', {
     year: 'numeric',
     month: 'long',
     day: 'numeric'
   })
-  const doc = generateCertificate(userName, moduleName, tier, points, date)
-  doc.save(`certificado-${moduleName.replace(/\s+/g, '-').toLowerCase()}.pdf`)
+  const doc = generateCertificate(userName, moduleName, tier, points, date, levelId)
+  doc.save(`certificado-vibe-coding-${LEVEL_LABELS[levelId] || 'basico'}.pdf`)
 }
